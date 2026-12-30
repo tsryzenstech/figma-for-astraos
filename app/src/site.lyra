@@ -1,0 +1,6 @@
+// What this app shows, and what is said about it.
+let SITE = "https://www.figma.com/files"
+let COMPANY = "Figma, Inc."
+let FACTS = [["All of Figma", "The official editor: files, FigJam, prototypes and Dev Mode. Several files stand beside each other as tabs."], ["Why the site", "The editor of Figma is a web app on every system: that is why this app shows the official site."], ["Only yours", "Sign-in and history are kept in this app, apart from your browser."]]
+let ABOUT = [["Not affiliated", "This is not an official app. {} neither made, approves nor supports it."], ["Why the site", "The editor of Figma is a web app on every system: that is why this app shows the official site."], ["Made with", "Firefox by Mozilla (Mozilla Public License 2.0), which astraOS brings along, shows the official site. The app adds no blocker and changes nothing that the site says."], ["This edition", "Window and Bubble Motion by ryzen's tech! for astraOS, under the GNU GPL 3. Source code and faults on GitHub."]]
+let LINKS = [["github.com/tsryzenstech/figma-for-astraos", "https://github.com/tsryzenstech/figma-for-astraos"], ["mozilla.org/firefox", "https://www.mozilla.org/firefox/"], ["figma.com", "https://www.figma.com/files"]]

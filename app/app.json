@@ -1,0 +1,23 @@
+{
+  "id": "figma-for-astraos",
+  "name": "Figma (for astraOS)",
+  "version": "1.0",
+  "author": "ryzen's tech!",
+  "about": "Figma on astraOS: the official site in a window of its own, with Bubble Motion. Unofficial app, not affiliated with Figma, Inc. Runs in Firefox by Mozilla.",
+  "icon": "icon.png",
+  "category": "create",
+  "words": [
+    "figma",
+    "design",
+    "figjam",
+    "prototype",
+    "ui",
+    "ux",
+    "whiteboard"
+  ],
+  "allow": [
+    "programs",
+    "network"
+  ],
+  "system": "27.1"
+}
