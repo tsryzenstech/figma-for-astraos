@@ -1,0 +1,13 @@
+// What this app shows on a phone, and what is said about it. How it does so is in main.lyra, which all apps of this kind share
+// (mobile/clients/site of github.com/tnuproject/astraos).
+let NAME = "Figma"
+let SITE = "https://www.figma.com/files"
+let HOSTS = ["figma.com"]
+let COMPANY = "Figma, Inc."
+/// The places in the bar below: symbol, name, address. None: the site has a bar of its own.
+let SECTIONS = []
+let DRESS = ""
+let FACTS = [["All of Figma", "The official site: your files, comments and prototypes, to look at and to talk about."], ["Why the site", "The editor of Figma is a web app on every system: that is why this app shows the official site. To draw, Figma wants a larger screen."], ["Only yours", "Sign-in and history are kept in this app, apart from your browser."]]
+/// What has to be known first, for a service that everybody has at a place of their own: a hint and a word about it.
+let ASKS = none
+let LINKS = [["github.com/tsryzenstech/figma-for-astraos", "https://github.com/tsryzenstech/figma-for-astraos"], ["figma.com", "https://www.figma.com/files"]]

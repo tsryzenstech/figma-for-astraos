@@ -18,3 +18,5 @@ All of Figma = Todo Figma
 The official editor: files, FigJam, prototypes and Dev Mode. Several files stand beside each other as tabs. = El editor oficial: archivos, FigJam, prototipos y Dev Mode. Varios archivos quedan uno junto a otro en pestañas.
 Why the site = Por qué el sitio
 The editor of Figma is a web app on every system: that is why this app shows the official site. = El editor de Figma es una app web en todos los sistemas: por eso esta app muestra el sitio oficial.
+The official site: your files, comments and prototypes, to look at and to talk about. = El sitio oficial: tus archivos, comentarios y prototipos, para verlos y comentarlos.
+The editor of Figma is a web app on every system: that is why this app shows the official site. To draw, Figma wants a larger screen. = El editor de Figma es una app web en todos los sistemas: por eso esta app muestra el sitio oficial. Para dibujar, Figma quiere una pantalla más grande.
